@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AionJanis | Twitch Info</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+    }
+
+    header{
+      background:linear-gradient(90deg,#6a00ff,#9d4edd);
+      padding:40px;
+      text-align:center;
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+    }
+
+    header h1{
+      font-size:50px;
+    }
+
+    header p{
+      margin-top:10px;
+      font-size:20px;
+      opacity:0.9;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:25px;
+      border-radius:15px;
+      margin-bottom:30px;
+      box-shadow:0 0 15px rgba(0,0,0,0.4);
+    }
+
+    h2{
+      margin-bottom:20px;
+      color:#bb86fc;
+    }
+
+    .socials a{
+      display:inline-block;
+      margin-right:15px;
+      margin-top:10px;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      color:white;
+      background:#9147ff;
+      transition:0.3s;
+    }
+
+    .socials a:hover{
+      background:#772ce8;
+      transform:scale(1.05);
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:15px;
+    }
+
+    table th,
+    table td{
+      border:1px solid #333;
+      padding:15px;
+      text-align:left;
+    }
+
+    table th{
+      background:#252525;
+      color:#bb86fc;
+    }
+
+    table tr:nth-child(even){
+      background:#181818;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      opacity:0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AionJanis</h1>
+    <p>Twitch Streamer & Gaming Creator</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Om AionJanis</h2>
+
+      <p>
+        AionJanis är en Twitch-streamer som kör gamingstreams,
+        underhållning och interaktion med chatten.
+        Streamen använder StreamElements-kommandon för att
+        låta tittare få information och interagera med streamen.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Sociala Länkar</h2>
+
+      <div class="socials">
+        <a href="https://twitch.tv/aionjanis" target="_blank">
+          Twitch
+        </a>
+
+        <a href="https://youtube.com/" target="_blank">
+          YouTube
+        </a>
+
+        <a href="https://discord.com/" target="_blank">
+          Discord
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Vanliga StreamElements Kommandon</h2>
+
+      <table>
+        <tr>
+          <th>Commands</th>
+          <th>Description</th>
+        </tr>
+
+        <tr>
+          <td>!commands</td>
+          <td>Shows some of the commands that i will add later.</td>
+        </tr>
+
+        <tr>
+          <td>!socials</td>
+          <td>Sho</td>
+        </tr>
+
+        <tr>
+          <td>!discord</td>
+          <td>My discord server.</td>
+        </tr>
+
+        <tr>
+          <td>!uptime</td>
+          <td>How long time my stream has been live.</td>
+        </tr>
+
+        <tr>
+          <td>!followage</td>
+          <td>How long you have followed the channel.</td>
+        </tr>
+
+        <tr>
+          <td>!points</td>
+          <td>Shows your stream points.</td>
+        </tr>
+
+        <tr>
+          <td>!gamble</td>
+          <td>Gamble your points.</td>
+        </tr>
+
+        <tr>
+          <td>!rank</td>
+          <td>Shows your ranking in the chat.</td>
+        </tr>
+
+        <tr>
+          <td>!watchtime</td>
+          <td>Shows your watch time.</td>
+        </tr>
+        <tr>
+          <td>!ppsize</td>
+          <td>Showing you inches of your penis and girth.</td>
+        </tr>
+        <tr>
+          <td>!bootysize</td>
+          <td>Showing the size of your booty.</td>
+        </tr>
+        <tr>
+          <td>!cupsize</td>
+          <td>Shows the size of your cups.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Hur man lägger till egna StreamElements-kommandon</h2>
+
+      <p>
+        Exempel:
+      </p>
+
+      <br>
+
+      <code>
+        !command add !instagram Följ mig på Instagram!
+      </code>
+
+      <br><br>
+
+      <p>
+        Detta skapar ett nytt kommando i StreamElements-chatboten.
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 AionJanis Fan Page
+  </footer>
+
+</body>
+</html>
